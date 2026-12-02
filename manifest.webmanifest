@@ -1,0 +1,24 @@
+{
+  "name": "پەلەوەری سلێمانی — Slemani Poultry",
+  "short_name": "پەلەوەر",
+  "description": "سیستەمی ئەلیکترۆنی تۆمارکردن، پشکنین، مۆڵەتدان و چاودێریکردنی پڕۆژەکانی پەلەوەر",
+  "lang": "ckb",
+  "dir": "rtl",
+  "start_url": "./#/dash",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f2ec",
+  "theme_color": "#1f4a35",
+  "categories": ["government", "business", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "نەخشە / Map", "url": "./#/map" },
+    { "name": "کەشفەکان / Inspections", "url": "./#/inspections" }
+  ]
+}
